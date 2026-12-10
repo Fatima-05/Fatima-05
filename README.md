@@ -9,7 +9,6 @@ SE student at **COMSATS University Islamabad, Abbottabad** (BSE 2024–2028), cu
 ## 🚀 Projects
 
 - 🤟 **[PSL Vision](https://github.com/Fatima-05/PSL_TO_SUB)**: real-time Pakistan Sign Language to Urdu subtitles
-- 📝 **[GradeScan](https://github.com/Fatima-05/QUIZ_AI)**: OMR quiz grader with a from-scratch CV pipeline
 - ✈️ **[Flypass Quantum](https://github.com/Fatima-05/FlyPass_Quantum)**: airline management system (Java, JavaFX, MySQL)
 
 ## 🤝 Connect
